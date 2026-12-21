@@ -1,0 +1,13 @@
+{
+  "root_tree": "63ca84a2d3ac06d4d1a7c3fbf025f31c00d39335",
+  "checks": {
+    "root_tree_reconstructed": true,
+    "tampered_blob_rejected": true,
+    "missing_entry_rejected": true,
+    "duplicate_path_rejected": true,
+    "wrong_root_rejected": true
+  },
+  "passed": 5,
+  "manifest_sha256": "c95def3aa94f70bcd23372fcf7a476a119eaccb3fd6cefe894de5fc1d3a69710",
+  "elapsed_ms": 14.007
+}
