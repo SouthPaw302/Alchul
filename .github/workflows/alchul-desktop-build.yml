@@ -1,10 +1,8 @@
 name: ALCHUL standalone desktop applications — Windows Linux macOS
 
+# Full desktop installers are release artifacts, not routine PR evidence.
+# Native Godot validation and visual/screenshot CI retain their existing triggers.
 on:
-  pull_request:
-    paths:
-      - "godot/**"
-      - ".github/workflows/alchul-desktop-build.yml"
   workflow_dispatch:
 
 permissions:
@@ -55,7 +53,7 @@ jobs:
           name: ALCHUL_Windows_x64_desktop_preview
           path: godot/build/desktop/packages/ALCHUL_Windows_x64.zip
           if-no-files-found: error
-          retention-days: 90
+          retention-days: 14
           compression-level: 0
 
       - name: Archive Linux desktop app
@@ -64,7 +62,7 @@ jobs:
           name: ALCHUL_Linux_x64_desktop_preview
           path: godot/build/desktop/packages/ALCHUL_Linux_x64.zip
           if-no-files-found: error
-          retention-days: 90
+          retention-days: 14
           compression-level: 0
 
       - name: Archive macOS Universal app (UNSIGNED — not notarized)
@@ -73,7 +71,7 @@ jobs:
           name: ALCHUL_macOS_Universal_unsigned_preview
           path: godot/build/desktop/packages/ALCHUL_macOS_Universal.zip
           if-no-files-found: error
-          retention-days: 90
+          retention-days: 14
           compression-level: 0
 
       - name: Archive reproducibility notes and SHA-256 checks
