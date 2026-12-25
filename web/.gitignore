@@ -1,0 +1,4 @@
+node_modules/
+dist/
+src/data/universeData.ts
+public/media/first_below_cross_section.svg

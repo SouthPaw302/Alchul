@@ -1,0 +1,2506 @@
+{
+  "schema": "nexus.project-baseline.v1",
+  "project": "alchul",
+  "repository": "SouthPaw302/Alchul",
+  "baseline_commit": "b2971c2156b388f6762dadbcd68ba0e57a6febc3",
+  "baseline_tree": "63ca84a2d3ac06d4d1a7c3fbf025f31c00d39335",
+  "reference": {
+    "repository": "SouthPaw302/NeuralMesh",
+    "branch": "sandbox-brain",
+    "commit": "a9530c366717a0c0223a84b961e62d3d11fe459f",
+    "directory": "nexus/"
+  },
+  "branches": [
+    {
+      "name": "batch09-asset-inventory-20261118",
+      "sha": "316ac1cef5f7e3d2d69acae9db3749e57918fd91"
+    },
+    {
+      "name": "batch10-original-gltf-pbr-pilot-20261118",
+      "sha": "dfd0f69e9a1336b514a35c7281d8a44020d57f5c"
+    },
+    {
+      "name": "batch11-peak-surface-inhabitants-study-20261119",
+      "sha": "1856971e7560006f00f5e91801ad3aad837cb970"
+    },
+    {
+      "name": "chapter-i-visual-play-rebuild-20261123",
+      "sha": "4b45e948499a89b80aa601cac35d092f5e4adad0"
+    },
+    {
+      "name": "feature/m1-river-3d-study",
+      "sha": "9ba03db0d6e97e59e45546042059de0e5d765a00"
+    },
+    {
+      "name": "fix/ci-web-and-m11-captures-20261122",
+      "sha": "4efa6525d27f34b4370d64adfa89f6261f20a31c"
+    },
+    {
+      "name": "full-existing-media-integration-20261119",
+      "sha": "54f179a0484c454fe34d4ebf508b45273d298e1f"
+    },
+    {
+      "name": "game-braided-reach-complete-chapter-20261119",
+      "sha": "e681d9b68fd4e143f191664c677abf4f70bf28d3"
+    },
+    {
+      "name": "implementation-m11-anatomy-lab-20261120",
+      "sha": "0910d6fc1b0fb1f5ca8aef378c5704c488f6aa98"
+    },
+    {
+      "name": "m11-t07-skeletal-joint-architecture-20261121",
+      "sha": "e48b86e951507993c98c14dab682ebb9db16f063"
+    },
+    {
+      "name": "m11-t08-t09-balance-grip-lab-20261121",
+      "sha": "26d8c1fca8d0acae067b4a4cde449a2ef048d5b5"
+    },
+    {
+      "name": "m11-t10-forces-locomotion-20261121",
+      "sha": "e8be12c46efe5ef03ee3d08a4df6f0430992af8b"
+    },
+    {
+      "name": "m11-t11-reproduction-oxygen-nursery-20261122",
+      "sha": "c7bd1b003778f47795a774af9e3fa5178cab3ae9"
+    },
+    {
+      "name": "m11-t12-science-first-present-world-20261123",
+      "sha": "dd91819b08efd8b898c5bb7bb39656d1be4cc8b3"
+    },
+    {
+      "name": "m11-t13-skinned-prototype-and-context-20261123",
+      "sha": "c522d76b7a735eac50e122b4d1a7be217dbdfeb4"
+    },
+    {
+      "name": "m11-t14-creator-anatomy-evidence-review-20261123",
+      "sha": "a5b86e340d96d2a3a4654fd25d7088bc9acc7b82"
+    },
+    {
+      "name": "m11-t15-original-settlement-clearance-audit-20261123",
+      "sha": "0a92379693eb2af3c73b85da957ae36e9089a45e"
+    },
+    {
+      "name": "m11-t16-experimental-inhabitants-gated-integration-20261123",
+      "sha": "bf15175e4be6da972914403f3d38e09a9bd0b1c6"
+    },
+    {
+      "name": "m11-t17-physical-sensing-after-t16-20261123",
+      "sha": "3aa169e1c4da07e19149af280516b71790fbe869"
+    },
+    {
+      "name": "m11-t17-physical-source-sensor-reaction-20261123",
+      "sha": "2a4c38a5d718e7c115173ede17363086d37d87a2"
+    },
+    {
+      "name": "main",
+      "sha": "b2971c2156b388f6762dadbcd68ba0e57a6febc3"
+    },
+    {
+      "name": "surface-zenith-3d-20261124",
+      "sha": "1b79cb8ea5e9b7f294f28cf512d5469121b56e97"
+    },
+    {
+      "name": "surface-zenith-fidelity-02-20261124",
+      "sha": "4bb8a7d5a8330f2aa6c61cbca1942dc8a2994183"
+    },
+    {
+      "name": "surface-zenith-fidelity-03-20261124",
+      "sha": "b90751c961859679c1b803f6aaae1d28ca5aaa42"
+    },
+    {
+      "name": "t18-t20-worldbuilding-perception-communication-conflict-20261123",
+      "sha": "8974d12063acfb91441e7fe8c14c261b0537c031"
+    },
+    {
+      "name": "t21-2-living-process-terrace-20261124",
+      "sha": "9a043ac9b9799bcef52b1ddca402976a2b22728e"
+    },
+    {
+      "name": "t21-3-seasonal-life-20261124",
+      "sha": "7c8177a4579cbe0836b4f5c43529f2edcc71986d"
+    },
+    {
+      "name": "t21-living-civilization-20261124",
+      "sha": "b117d986d105a5bc0ef51c6dbbebf65d54b6c176"
+    },
+    {
+      "name": "t22-era-boundaries-20261124",
+      "sha": "63f81098f9f7375d9ffa9325bb10dd35dd42c0eb"
+    },
+    {
+      "name": "worldbuilding-independent-technological-evolution-20261123",
+      "sha": "9972cf44f31a4bb9a490058f492fe31cf0c30476"
+    },
+    {
+      "name": "worldbuilding-modern-directed-evolution-watchers-factions-20261123",
+      "sha": "8bb5c8f4bb5dedccdac5fcb0013f8517bd36841d"
+    }
+  ],
+  "entries": [
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "99c4dee94f5b1e8022356e858bddab9f9f2b8afe"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "db65ee49c41bb04f9a923086784e2009d09044cd"
+    },
+    {
+      "path": ".github/workflows/alchul-desktop-build.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24bd96cc609e3cb5a762ecd582322bc6606eaed1",
+      "size": 3087
+    },
+    {
+      "path": ".github/workflows/alchul-game-screenshots.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13b0ec61ed3aeec6734cbc09de662c4fddcb2af7",
+      "size": 3150
+    },
+    {
+      "path": ".github/workflows/alchul-m10-visual.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "778f9a4630bfd4b204979abc97cd57f437be5245",
+      "size": 4091
+    },
+    {
+      "path": ".github/workflows/alchul-m10-web-profiles.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6502edbab2526c67ee9e57fc48b01166f4903e91",
+      "size": 2257
+    },
+    {
+      "path": ".github/workflows/alchul-m7-visual.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f718cded6058925ced76770e993ff7957249cd5",
+      "size": 2608
+    },
+    {
+      "path": ".github/workflows/alchul-m8-web-preview.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bef61b6634c43617d086eab1d98a1bd714ccec4e",
+      "size": 2453
+    },
+    {
+      "path": ".github/workflows/alchul-native-validation.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3221319c399e5b28e5454c3937376e3d2c74c17",
+      "size": 26047
+    },
+    {
+      "path": ".github/workflows/alchul-pages.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e7ee7ee5a26af2e28385773ff38bcc7713c53f2",
+      "size": 2982
+    },
+    {
+      "path": ".github/workflows/alchul-surface-zenith-fidelity.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18168eff8f4cde3bc0cadef569766ba871a7608c",
+      "size": 3290
+    },
+    {
+      "path": ".github/workflows/alchul-surface-zenith.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18718d073b9dd866744cc87f67686ad8dafafe54",
+      "size": 3110
+    },
+    {
+      "path": ".github/workflows/alchul-t21-living-systems.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de0157377b3c5b1389397d5fef40c5610000ef48",
+      "size": 4089
+    },
+    {
+      "path": ".github/workflows/alchul-t21-p2-living-terrace.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5286a7db0e4386108d1ceada160b829c9d34b1d3",
+      "size": 4135
+    },
+    {
+      "path": ".github/workflows/alchul-t21-p3-seasonal-life.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "026c596ba47f2c922a865628bffcd0a642f4474f",
+      "size": 4217
+    },
+    {
+      "path": ".github/workflows/alchul-t22-era-boundaries.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e12f65f2237a19f834d158c7f4b91f0cc782b0c",
+      "size": 5625
+    },
+    {
+      "path": ".github/workflows/alchul-web-export.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "562182f046b21faa044a412898ddbdabb32afb38",
+      "size": 1384
+    },
+    {
+      "path": "AGENT_BOOT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b48eeda8b03ba659cfa038952827d3492ce6df3b",
+      "size": 3827
+    },
+    {
+      "path": "ALCHUL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf5cec9443823503b9ef0e3f93202089f6cbed64",
+      "size": 3261
+    },
+    {
+      "path": "ARCHIVE",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8ef3d99647ca3a9d92009119c18c3ca9be299dae"
+    },
+    {
+      "path": "ARCHIVE/CHAT_2026-10-05_FULL_VISIBLE_TRANSCRIPT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18e17c0b4a055b2b21e79f10e5026ee26f56ef6f",
+      "size": 31281
+    },
+    {
+      "path": "ARCHIVE/SESSION_2026-09-28_29_ORIGIN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb11d5b5d5f421376a9093a7455e6bbf78f6c848",
+      "size": 7552
+    },
+    {
+      "path": "CANON.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ef28a46095a95bc1509be1e1952d178bcab5da5",
+      "size": 16609
+    },
+    {
+      "path": "CENTRALIZATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93931c6878a4a090034e6ee23fe53ae6fb4d7243",
+      "size": 4304
+    },
+    {
+      "path": "CIVILIZATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83977fdfff30a32da81ea57b69cbeea2ef993d38",
+      "size": 6962
+    },
+    {
+      "path": "DEEP_EARTH.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a2fa714603aab718e793ce3b6f6d98038d249ef",
+      "size": 5017
+    },
+    {
+      "path": "LAST_SURFACE_AGE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81863efcefc11a9a43c710a58adcc5c4403f5ebe",
+      "size": 4960
+    },
+    {
+      "path": "LORE",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c3acbc15c7be805a874bb9f88389c4d4f326879e"
+    },
+    {
+      "path": "LORE/BELIEF_HISTORY_ARCHETYPES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52816c46b4bca77b8ffdfc80fec76745b96ce619",
+      "size": 16968
+    },
+    {
+      "path": "LORE/CHRONICLES_NARRATIVE_FRAME.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7cd1dc0a301cf3ec6a16e6d85f2d39d790c67e4",
+      "size": 5931
+    },
+    {
+      "path": "LORE/EMBODIED_WORLDVIEW_ATLAS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e03146b6bf636f715e0ecf2789f80dac474a02e",
+      "size": 19622
+    },
+    {
+      "path": "LORE/INDEPENDENT_TECHNOLOGICAL_EVOLUTION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3d76131d6bdffd32c9201905bcbef41446f3dec",
+      "size": 11765
+    },
+    {
+      "path": "LORE/INDIVIDUAL_01_TESH_BODY_AND_LIFE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0586e13f75894a26c16fac65ed0352f33d67eda",
+      "size": 9535
+    },
+    {
+      "path": "LORE/T18_THE_UNCLOSED_ACCOUNT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93d9630e2e6fb4065c7975cf5991794a5c692ae1",
+      "size": 4900
+    },
+    {
+      "path": "LORE/T19_THE_LANGUAGE_OF_WEIGHTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e0ca6760e1ecdec927b6d33f681336bab1f6ca1",
+      "size": 5085
+    },
+    {
+      "path": "LORE/T20_THE_TWO_READINGS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05273db4ca445091d7c87a2c7d1abb3826db0b39",
+      "size": 4538
+    },
+    {
+      "path": "LORE/THREE_LENS_3D_STORYBOARD.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "799e1b58e9b572d8720464a76320905cffe31c94",
+      "size": 9532
+    },
+    {
+      "path": "MEDIA",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3dff7fa8aa6c3717bb8fa2ad2495256cf33cc641"
+    },
+    {
+      "path": "MEDIA/ALCHUL_POST_MERGE_IMPLEMENTATION_MASTER_PLAN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "237dcb38c044fd07e0b6619fb18575124af9b0c8",
+      "size": 20763
+    },
+    {
+      "path": "MEDIA/ASSET_INTEGRATION_REGISTER.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59f2d2b6a86d88efa53efc9279838accabcc67d3",
+      "size": 155674
+    },
+    {
+      "path": "MEDIA/ASSET_INTEGRATION_REGISTER.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db8c93848b5176b34b9a9ba55541b0859672948a",
+      "size": 8150
+    },
+    {
+      "path": "MEDIA/CHAPTER_I_PLAYABLE_RELEASE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b2375ce66b1a104c7b06cded6feae684c59b5c5",
+      "size": 5336
+    },
+    {
+      "path": "MEDIA/CHAPTER_I_V1P1_GAMEPLAY_VISUAL_REBUILD.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61dc132325b372aaf0ad4add441017e8da88d317",
+      "size": 6476
+    },
+    {
+      "path": "MEDIA/CI_RELEASE_REPAIR_2026-11-22.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58fb3d22a9b19483e03e79149d6c8f50f2c619e2",
+      "size": 2819
+    },
+    {
+      "path": "MEDIA/FIRST_BELOW_CROSS_SECTION.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d49d8387bef6fc4ac05291e66c1a23ac201b2e8d",
+      "size": 9146
+    },
+    {
+      "path": "MEDIA/M10_BROWSER_BOTTLENECK_PROFILING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d9c2ba85c3d1baf71a89bc94471829de72d457b",
+      "size": 3825
+    },
+    {
+      "path": "MEDIA/M10_BROWSER_RENDERING_SYSTEMS_RESEARCH_2026-11-19.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cca828448abe320c538fb6b7b1e3ddf7d54215b3",
+      "size": 11008
+    },
+    {
+      "path": "MEDIA/M10_DESKTOP_APP_RELEASE_CANDIDATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a957fd0d200c3c8dade43b0a194cdb2a4853da5",
+      "size": 4515
+    },
+    {
+      "path": "MEDIA/M10_ORIGINAL_SOURCE_IMPORT_AND_VALIDATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7223046e1c7de577648408e04334c85ec9462b07",
+      "size": 12228
+    },
+    {
+      "path": "MEDIA/M11_BATCH_01_VISUAL_REVIEW_AND_GATES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a921e7c5c09fb14ed53194f9f353fe973c40b431",
+      "size": 6259
+    },
+    {
+      "path": "MEDIA/M11_LAB_IMPLEMENTATION_01.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d40dcc30ab7688ab02cef1a824b7906c76661cc9",
+      "size": 3913
+    },
+    {
+      "path": "MEDIA/M11_PEAK_SURFACE_INHABITANTS_COMPARATIVE_DOSSIER.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75bf8ff5ae4c2dc852c26058b8f9ef3f3a35fb48",
+      "size": 11477
+    },
+    {
+      "path": "MEDIA/M11_T06_TEN_INDEPENDENT_PLATES_AND_SCIENCE_QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "254c6fcb372998c4bcfff8e70af266431e4b8f9f",
+      "size": 6035
+    },
+    {
+      "path": "MEDIA/M11_T07_SKELETAL_JOINT_ARCHITECTURE_AND_QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5df4f43113134b5133894313d864dd339c99ebf",
+      "size": 8094
+    },
+    {
+      "path": "MEDIA/M11_T08_T09_BALANCE_CONTACT_STUDY_AND_GATES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "780fe8b92a76b875791c76249e46962347eb7271",
+      "size": 7403
+    },
+    {
+      "path": "MEDIA/M11_T10_BIOMECHANICS_FORCES_AND_CORRIDOR_VALIDATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e36dedd0fce1e0e8c8290368056236d637263d6",
+      "size": 9357
+    },
+    {
+      "path": "MEDIA/M11_T11_REPRODUCTIVE_GAS_NURSERY_CONSTRAINTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45b3c898b6a98d07f22fd9bcb42361902e866bed",
+      "size": 11081
+    },
+    {
+      "path": "MEDIA/M11_T12_SIX_INHABITANTS_SCIENCE_FIRST_ATLAS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "120f88ca78088449c2d510b061ee10395f767fb0",
+      "size": 10211
+    },
+    {
+      "path": "MEDIA/M11_T13_PROVISIONAL_SKINNED_RIG_AND_CONTEXT_GATES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "119025c67fbb4f4c3146c2fa618b8a5ba8d0cb8c",
+      "size": 8532
+    },
+    {
+      "path": "MEDIA/M11_T14_CREATOR_ANATOMY_REVIEW_AND_DECISION_GATES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fab847eadc7608fbca408db4bea745f5fd72411",
+      "size": 7936
+    },
+    {
+      "path": "MEDIA/M11_T15_ORIGINAL_SETTLEMENT_GEOMETRY_AND_BODY_PROBES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ca30c4be365df0e8adbf9d0e19dc14af8ac6a1e",
+      "size": 8204
+    },
+    {
+      "path": "MEDIA/M11_T16_EVOLUTIONARY_INHABITANT_MODELS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a48306677b65d2abec3fa3fe0217869984e199e",
+      "size": 9106
+    },
+    {
+      "path": "MEDIA/M11_T17_PHYSICAL_SENSING_CAUSAL_ENGINE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "975bccb591a05fa854dded3e318e621c898ea615",
+      "size": 3609
+    },
+    {
+      "path": "MEDIA/M1_RIVER_3D_STUDY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78a3a19cc6d42fc48869618e74e429a9920752b7",
+      "size": 4721
+    },
+    {
+      "path": "MEDIA/M2_RIVER_STATION_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "153b9ba42db97a7438c0f883ae49cfd9f0a49cf9",
+      "size": 4034
+    },
+    {
+      "path": "MEDIA/M3_NURSERY_3D_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb88fa170a3fba78162d0226b0e26a48ce92a6c7",
+      "size": 4401
+    },
+    {
+      "path": "MEDIA/M4_HARVEST_3D_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd9ed38dc3a5cb711f293c63b2c3fe3c2bb8db80",
+      "size": 4874
+    },
+    {
+      "path": "MEDIA/M5_CONNECTED_SETTLEMENT_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34771c430bd213f045683e1d39c9a4f3cbe2eadf",
+      "size": 4699
+    },
+    {
+      "path": "MEDIA/M6_MATERIALS_LIVING_RIVERBANK_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a74f3baf6ab6c098a972aca1a5c154e2583573f",
+      "size": 4462
+    },
+    {
+      "path": "MEDIA/M7_GODOT_NATIVE_VISUAL_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b449eeea976b443413ffcd824a68f7440d771b6",
+      "size": 8179
+    },
+    {
+      "path": "MEDIA/M8_WEB_PREVIEW_AND_QA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49426d2af90e6a272713cc9d43f94f51b6d9d004",
+      "size": 7098
+    },
+    {
+      "path": "MEDIA/M9_SOURCE_INTEGRITY_CHECK.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51ccb1190f251f5f3f25b698eca6dac4a1ed8305",
+      "size": 5708
+    },
+    {
+      "path": "MEDIA/PRODUCTION_ASSET_INDEX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5160fe3f296e781492b020a370d45106583e61ad",
+      "size": 3276
+    },
+    {
+      "path": "MEDIA/REFERENCES",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1846df1ff2ee9397a69d1b757cca9660b00b9f4e"
+    },
+    {
+      "path": "MEDIA/REFERENCES/CREATIVE_01_ARCHIVISTS_JOURNAL_SILURIANS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad6ccfa04ebe636f62e0b342897f026110ec6bf5",
+      "size": 4047
+    },
+    {
+      "path": "MEDIA/ROADMAP_M9_M12_ASSETS_AND_INHABITANTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1decd734986a105cfc5ad93c983f0de9db45610a",
+      "size": 7372
+    },
+    {
+      "path": "MEDIA/SURFACE_ZENITH_CONCEPT_TO_3D.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe86916a32897eb279cf0ce818972fdddbb0c010",
+      "size": 1552
+    },
+    {
+      "path": "MEDIA/SURFACE_ZENITH_FIDELITY_PASS02.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d78529c81a14024fd8f5b9ec8f27560a7ed743cb",
+      "size": 1660
+    },
+    {
+      "path": "MEDIA/T18_T20_WORLD_BUILDING_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "976383967b551639cd0e67ca58c2500de0ae9ce0",
+      "size": 4348
+    },
+    {
+      "path": "MEDIA/T21_LIVING_CIVILIZATION_FIRST_SYSTEMS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd531b353e831d5fca4a5316e3de83cb7f6b3a0d",
+      "size": 10041
+    },
+    {
+      "path": "MEDIA/T21_NATIVE_VERIFIED_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ef2ddcb189732672b19e8f35f08a64d7318ba1c",
+      "size": 3739
+    },
+    {
+      "path": "MEDIA/T21_P2_PROCESS_TERRACE_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74b97f1fc4fd9e013b5bd8003942babce090bb39",
+      "size": 8651
+    },
+    {
+      "path": "MEDIA/T21_P3_SEASON_RECORD_DELIVERY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02a40480c778bdd38da723ed5f5887a39ad6223f",
+      "size": 2595
+    },
+    {
+      "path": "MEDIA/T22_ERA_BOUNDARIES_AND_SETTLEMENT_REVIEW.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9627a2bdac3fc043b5a798913611d9d7b948ef3d",
+      "size": 5069
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fba5c4d21d7f19f3efbdb6cae3040d7b50c471d1",
+      "size": 15008
+    },
+    {
+      "path": "RESEARCH",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9dfd282a20f1b8473490158ab1ada4287ad12792"
+    },
+    {
+      "path": "RESEARCH/ECOLOGY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b6a37174243c5e58693ca92848a16111e83c129",
+      "size": 10481
+    },
+    {
+      "path": "RESEARCH/FIRST_BELOW.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14d67da391d18bfa9718c2738335ec533e8b1fc9",
+      "size": 25324
+    },
+    {
+      "path": "RESEARCH/FIRST_BELOW_CORRIDOR.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c39d2a173001141dcfe0e16d98a4da4e77fa4f67",
+      "size": 13881
+    },
+    {
+      "path": "RESEARCH/FIRST_BELOW_TIME_SLICE_70MA.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c337e232225be02ed69782229db9325552d9010",
+      "size": 12757
+    },
+    {
+      "path": "RESEARCH/FOUNDERS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6264450b4a04432f0ddefa5cc1cbe73c7df1b7d1",
+      "size": 13864
+    },
+    {
+      "path": "RESEARCH/LAST_SURFACE_AGE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c14a105e5f4aebc655209d091ad78576ab183ab0",
+      "size": 11883
+    },
+    {
+      "path": "RESEARCH/MATURE_SURFACE_BODY_EVIDENCE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bf84713efaafd2bffdb9a633b34e70e9bfccab1",
+      "size": 11406
+    },
+    {
+      "path": "RESEARCH/PEAK_SURFACE_CIVILIZATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b94a2e3f2dd1d212cdecc701e464e3108c6dff9e",
+      "size": 17217
+    },
+    {
+      "path": "RESEARCH/PENDING_RESEARCH_AND_HUMAN_VALIDATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e473ee6e5bca687f863cd970ef1f6ca5edca0065",
+      "size": 12019
+    },
+    {
+      "path": "RESEARCH/SCIENCE_FIRST_EARTH_TO_PRESENT_T12.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cad9c02ac430cad0d94a376a9aff6024e54d775e",
+      "size": 11214
+    },
+    {
+      "path": "RESEARCH/SUBSURFACE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76508fa84618a4dab8eff8f60dbd641e79545a51",
+      "size": 13456
+    },
+    {
+      "path": "SPECIES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1de16fb1a76415300286c0b8a206275129f74d21",
+      "size": 3881
+    },
+    {
+      "path": "TIMELINE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe4845308b3d99d9567e8eadb3b12bc13511310c",
+      "size": 8010
+    },
+    {
+      "path": "VISUAL_CANON.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd9fffce330e0986886c2032eb7c618d9217e864",
+      "size": 1535
+    },
+    {
+      "path": "WRITING",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d072e312d1eae65b862eb4ebac293818d6a2de9a"
+    },
+    {
+      "path": "WRITING/CHRONICLES_00_THE_FIRST_SILENCE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ca6905e8dc8e97131d0c0512e2c9e88597beefe",
+      "size": 3558
+    },
+    {
+      "path": "WRITING/CHRONICLE_01_WHEN_THE_HIGH_BANK_MOVED.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39ac592037732d87f70bdedffc80f74e974c7a4e",
+      "size": 22517
+    },
+    {
+      "path": "WRITING/CHRONICLE_02_THE_SECOND_BREATH.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb4dbb427d7df021ba2bc1a6c69936149a303e39",
+      "size": 20054
+    },
+    {
+      "path": "WRITING/CHRONICLE_03_THE_SOUND_IN_THE_SUPPORT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b84c706296dbf0672386b989b8aa927594c95f63",
+      "size": 8295
+    },
+    {
+      "path": "WRITING/CHRONICLE_04_THE_WORK_BETWEEN_WARNINGS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "619283d71b7aed74cd5acf76a49d6b5f3f2d1403",
+      "size": 6916
+    },
+    {
+      "path": "WRITING/CHRONICLE_05_THE_SEASON_RECORD.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16d92137f6678c28a05e2c55422630fc1b66ca20",
+      "size": 2715
+    },
+    {
+      "path": "WRITING/CHRONICLE_06_THE_THRESHOLD.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9863e32da2b61aa8655a39f66b5f3de64378e98f",
+      "size": 1661
+    },
+    {
+      "path": "WRITING/CHRONICLE_07_THE_CITY_THAT_GREW.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5ba38ff41df1bbd06474f667a33da9a88febade",
+      "size": 5330
+    },
+    {
+      "path": "WRITING/PERSPECTIVES_01_THE_SAME_CHAMBER.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57744fc5764a84beabca927765d33f126f78d967",
+      "size": 7966
+    },
+    {
+      "path": "WRITING/SCENE_03_FIVE_DISTANCES_AROUND_TESH.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43c7579ba6dc8ac4a4ebd098e78db2156be1cbe3",
+      "size": 8437
+    },
+    {
+      "path": "WRITING/SETTLEMENT_01_BRAIDED_REACH_WORKING_RECONSTRUCTION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4303834131df9eede7fca8bf2b263d38b0635af",
+      "size": 21820
+    },
+    {
+      "path": "WRITING/SETTLEMENT_02_FIRST_BELOW_WORKING_RECONSTRUCTION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b33f85cc48a9eaf92b92c6140f1dcadcb2d2bb42",
+      "size": 16743
+    },
+    {
+      "path": "WRITING/T18_T20_THE_RIVER_ANSWERED_TWICE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd793047c241f3f678c12c9401658a6373a22f41",
+      "size": 7349
+    },
+    {
+      "path": "godot",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9180a6d00343d5981b6a86f91a064a8a7caf2c9f"
+    },
+    {
+      "path": "godot/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d6ef227dc6b430bbe0e2e7ddd1fbed558d4440a",
+      "size": 117
+    },
+    {
+      "path": "godot/PROTOTYPE_AUDIT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33b04ab0f6e62fbb815de519eed7f4f7c6a6af81",
+      "size": 2426
+    },
+    {
+      "path": "godot/PROVENANCE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a5929de3f291b57b0a62050a7966d629844c254",
+      "size": 5215
+    },
+    {
+      "path": "godot/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a8dada7253558264b45451fa90aaeb560b6ee49",
+      "size": 19685
+    },
+    {
+      "path": "godot/WEB_PUBLISHING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b71d0b05409d5130baa683cf19fa514fc48a48b",
+      "size": 3488
+    },
+    {
+      "path": "godot/assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "98ce12e9ae48ffbf9e787a996c25921bfc2fb325"
+    },
+    {
+      "path": "godot/assets/m1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "044cf19916f1f007f64e6eb8991bec95691341a9"
+    },
+    {
+      "path": "godot/assets/m1/ALCHUL_M1_GEOMETRY_01.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19256c4012cf2bb82b1373ee1291d0fa47483069",
+      "size": 1375176
+    },
+    {
+      "path": "godot/assets/m1/ALCHUL_M1_GEOMETRY_02.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d60b9c4e020c6b3fad263cfc2a439d44035ceffc",
+      "size": 783832
+    },
+    {
+      "path": "godot/assets/m1/ALCHUL_M1_GEOMETRY_03.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5beb68be46531cdce480f5c32bf842a2e849a567",
+      "size": 1191700
+    },
+    {
+      "path": "godot/assets/m1/ALCHUL_M1_GEOMETRY_04.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58f4b9efaf09a8273da0cd805701e37904020654",
+      "size": 1086224
+    },
+    {
+      "path": "godot/assets/m1/ALCHUL_M1_GEOMETRY_05.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ebefddf1373bd064b505e686679017e22615030",
+      "size": 1134840
+    },
+    {
+      "path": "godot/assets/m2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "539a440df7f69a14de27ea7259e03caba8248404"
+    },
+    {
+      "path": "godot/assets/m2/ALC_M2_RIVER_STATION_v001.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd1cfbc00fc3a4c03b33b3e34b41f18821eecbeb",
+      "size": 2364296
+    },
+    {
+      "path": "godot/assets/m3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6a949ee726db35459c224094337ca22374c70a82"
+    },
+    {
+      "path": "godot/assets/m3/ALC_M3_NURSERY_CIRCULATION_v001.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04fd5a164de4685ae5a6b95d1eb2d6141c4e860a",
+      "size": 1680296
+    },
+    {
+      "path": "godot/assets/m4",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0f470bb90a2b54d2dbaa5c17f4ac3fd2d65acb29"
+    },
+    {
+      "path": "godot/assets/m4/ALC_M4_HARVEST_PRECINCT_v001.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3db6de2197f26f1cfea59d26aa6b515d5a9917dd",
+      "size": 2147656
+    },
+    {
+      "path": "godot/assets/m5",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "04d93a2019f1575bce56cf272c655e4aa2bb3e44"
+    },
+    {
+      "path": "godot/assets/m5/ALC_M5_CONNECTIVE_SETTLEMENT_v001.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f48f3da5da8864e839a7076f49cdac74b92f9e3",
+      "size": 1973640
+    },
+    {
+      "path": "godot/assets/m6",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1bc801724b921a959580a5165954cf9708f52b6b"
+    },
+    {
+      "path": "godot/assets/m6/ALCHUL_M6_GEOMETRY_01.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d16780bffa5c664932dc0afb394ec4e0c7bd4216",
+      "size": 1107488
+    },
+    {
+      "path": "godot/assets/m6/ALCHUL_M6_GEOMETRY_02.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03b8287b7bfb61efa948412e6fe95934674a19f0",
+      "size": 1076672
+    },
+    {
+      "path": "godot/assets/m6/ALCHUL_M6_GEOMETRY_03.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db1254ad0acd55be4b50989c313178bf447943db",
+      "size": 1303860
+    },
+    {
+      "path": "godot/assets/m6/ALCHUL_M6_GEOMETRY_04.glb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b914900b3fa90fc27d6c303f5cfeeed21694f5a",
+      "size": 1000040
+    },
+    {
+      "path": "godot/assets/m6/textures",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c69c1a3ca59bdc856bf8cfc4943021a9d8b6b87c"
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_clay_albedo_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "233adbe3e83215ea6430a3951187d4d323135889",
+      "size": 370524
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_clay_height_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b11dfaf481f76c7737aec90e551e28328c9d271",
+      "size": 248890
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_clay_normal_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f9de7ffc194bfbdf55c68b5153ad88c0a1c9eb5",
+      "size": 789164
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_clay_roughness_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31e99092b4447b8da2b9acc7b5d3ac44a2defbfb",
+      "size": 139951
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_fern_albedo_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "611b1d25249c183bca6be9c9f69ccd563e21a0b1",
+      "size": 391045
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_fern_height_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad57e21c552384f62b7c61e9a9d7d749801b6ed7",
+      "size": 248771
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_fern_normal_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45fe292550e46f7e039d8726c627233c9ff20abd",
+      "size": 789039
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_fern_roughness_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b84bc6a771b7022236f063082dc6db8add4c7724",
+      "size": 139851
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_limestone_albedo_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f48ee51ace57f0e1c091ebde95e3979a90df4ca",
+      "size": 413759
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_limestone_height_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8347b0421f4bfb5ec5ce16ea550d81cb3c692c9",
+      "size": 252326
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_limestone_normal_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "331bb35a47c3073fea62da1dc74b9078591cd4dc",
+      "size": 794521
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_limestone_roughness_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b1aac4685566d5c420e639e57d85aab99c4354e",
+      "size": 142946
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_moss_albedo_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c83ed9f85da9cf5d75e5fc47882ed2106cad43bf",
+      "size": 378984
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_moss_height_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc964cc8b414198643a2b286586ed2268918bf29",
+      "size": 248648
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_moss_normal_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b51463ce1bd575cfb13902ac8671964624df9f7",
+      "size": 788322
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_moss_roughness_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a014dc25b1a58dce1ea20b01c51628e74c7a946",
+      "size": 139552
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_rootwood_albedo_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b7ebcfb23a9e230065b3bdddcff55f47f258c23",
+      "size": 346393
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_rootwood_height_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72d833cc1507a07ee255888dfd9003746e2f88fa",
+      "size": 215382
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_rootwood_normal_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e00bfd786913bac7c7170d899e5b6d3d1b5293a",
+      "size": 637530
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_rootwood_roughness_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bda91f75cf651ceeb3816a60daa169bad0eb9c9a",
+      "size": 115522
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_silt_albedo_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5782c095e115192a381bbf45684b51b4c6e53c8",
+      "size": 317755
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_silt_height_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e7057e90c03ae766255df393d9f3c56afa05e98",
+      "size": 249054
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_silt_normal_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9abff2386081313cb740b7edbe88886bc82b168",
+      "size": 789823
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_silt_roughness_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2c17ab872c5c8ca08f7a08dfdf21cceb22fc28b",
+      "size": 139912
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_water_albedo_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47d2eacaf2e81642a38dcdaed33aaaf957f3e765",
+      "size": 302962
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_water_height_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c62f955fd8961d9b9da79fec9cf99f17b42c0d53",
+      "size": 187001
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_water_normal_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa1f5132616a96d2489bfc96209a55dbcfe6c236",
+      "size": 533524
+    },
+    {
+      "path": "godot/assets/m6/textures/ALC_M6_water_roughness_768.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9b70ed17978647415eb55b1215b031bf02741cf",
+      "size": 110469
+    },
+    {
+      "path": "godot/data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "927eaa7bf9cc141b1860e6e2a8e0d5148407e03f"
+    },
+    {
+      "path": "godot/data/m10_m6_archive_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22e877d64d29743075810322f2fa1812f9562202",
+      "size": 8248
+    },
+    {
+      "path": "godot/data/m11_anatomy_candidates.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66773f592235cabd81d90f73dc55c330e78b867d",
+      "size": 3204
+    },
+    {
+      "path": "godot/data/m11_t07_skeletal_reference.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8e1981132bb9e2cdfd8635728289c66eb180ea6",
+      "size": 21548
+    },
+    {
+      "path": "godot/data/m11_t08_t09_experiment.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df9d307a5faae2f80e57d21c335e3163e2c09431",
+      "size": 2447
+    },
+    {
+      "path": "godot/data/m11_t08_t09_results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b52608febd91a0bd602807ae5ff1c94053d8a70b",
+      "size": 11782
+    },
+    {
+      "path": "godot/data/m11_t10_force_locomotion_config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72dab2c37b891c414fa4250ca41ba2dabdc907e8",
+      "size": 2826
+    },
+    {
+      "path": "godot/data/m11_t10_force_locomotion_results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "226bdebf8ab430dceffe1c80219faddeb04e6d68",
+      "size": 34701
+    },
+    {
+      "path": "godot/data/m11_t11_reproductive_constraints.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9460ef0ce3963a6d9ff1de2e134618db95a376f1",
+      "size": 4544
+    },
+    {
+      "path": "godot/data/m11_t11_screening_results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef0fc0ce1d68cf4dac2bd77ca50b91e34a229bac",
+      "size": 8381
+    },
+    {
+      "path": "godot/data/m11_t12_inhabitant_candidates.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7e024dc7b56e962402df171a488b4a4ac615caa",
+      "size": 7816
+    },
+    {
+      "path": "godot/data/m11_t12_real_earth_timeline.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f461a2c412440f9e5b70dab3586508daa711f78",
+      "size": 13424
+    },
+    {
+      "path": "godot/data/m11_t14_anatomy_review.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dec90c2e9105f8c763d67c4dd336a3b183586024",
+      "size": 5659
+    },
+    {
+      "path": "godot/data/m11_t15_settlement_probes.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f4c6b8493f965feeff75bc804ee285f815552af",
+      "size": 2272
+    },
+    {
+      "path": "godot/data/m11_t16_evolutionary_profiles.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "090f83fb6dda02292598de25f674eb8a53bcfcbd",
+      "size": 7311
+    },
+    {
+      "path": "godot/data/m11_t17_physical_sensing.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba5fd622f7607bfcdb2db1db13608b68087df0ec",
+      "size": 5105
+    },
+    {
+      "path": "godot/data/m1_partition_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50a0c6b99c641d661c2f199d17f978fe024fa228",
+      "size": 2856
+    },
+    {
+      "path": "godot/data/m6_partition_manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "008ca4a3e7b90a1b3cd1ac972959a9f4816212bd",
+      "size": 2251
+    },
+    {
+      "path": "godot/data/t18_t20_the_river_answered_twice.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "172ef3071dc87a5d4506b631c7aa6478eb679f77",
+      "size": 5952
+    },
+    {
+      "path": "godot/data/t21_living_systems.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dd0942c15a080092a1215eda2a01da815c66174",
+      "size": 5577
+    },
+    {
+      "path": "godot/data/t22_era_registry.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62c3c5fb4d37c8081b6d7dae1acd53583034305f",
+      "size": 2837
+    },
+    {
+      "path": "godot/data/worldbook.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "603d9b2950d1dcfdc436df983f3eaad1a12b80a4",
+      "size": 4232
+    },
+    {
+      "path": "godot/export_presets.cfg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e138e87507c92c8536ad6bae5c43e0711686e66",
+      "size": 2712
+    },
+    {
+      "path": "godot/project.godot",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85a250f72ed13ea2e05e94c3e59b8df214256152",
+      "size": 892
+    },
+    {
+      "path": "godot/scenes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a37eadaf08b9d182fce94aad7e99669243a8e6be"
+    },
+    {
+      "path": "godot/scenes/m10_import_pilot.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f80776b0c7f4552345eb57c765d283b7e3cd229",
+      "size": 211
+    },
+    {
+      "path": "godot/scenes/m11_anatomy_lab.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3d9d4762f91a2d7b94a0b411450efdfea749c28",
+      "size": 209
+    },
+    {
+      "path": "godot/scenes/m11_t07_joint_lab.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e55bfed2809fb11acf5af0077842390b938fb91",
+      "size": 209
+    },
+    {
+      "path": "godot/scenes/m11_t08_t09_lab.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b024c85493ecb52886607c83aa0e0b7b39866d7c",
+      "size": 218
+    },
+    {
+      "path": "godot/scenes/m11_t10_corridor_lab.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82578f27fa673072ddf050d0486f917dfc2ce715",
+      "size": 223
+    },
+    {
+      "path": "godot/scenes/m11_t11_reproductive_lab.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a601b4bcc857be4a68691734477da4f7a8a21e6",
+      "size": 230
+    },
+    {
+      "path": "godot/scenes/m11_t12_era_people_lab.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c844d20e3eb710e2ae6f280a6dbef4401fa9e0b",
+      "size": 227
+    },
+    {
+      "path": "godot/scenes/m11_t13_skinned_character_lab.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd02979d68cd4cb62cb1adae785812ed1fbda76b",
+      "size": 227
+    },
+    {
+      "path": "godot/scenes/m11_t14_creator_anatomy_review.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcb147f10dd6475d82b205edb550474c4bd7ac7d",
+      "size": 232
+    },
+    {
+      "path": "godot/scenes/m11_t15_settlement_geometry_lab.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfdf3dfdcddaa895fa7e128d546e81e72c6c57fd",
+      "size": 240
+    },
+    {
+      "path": "godot/scenes/m11_t16_evolutionary_lab.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94dbd3191a20099624df93676c96b5aefdca901e",
+      "size": 231
+    },
+    {
+      "path": "godot/scenes/m11_t16_experimental_inhabitants.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "870c3e5d2ea6b9f9c3000cb2f3e5fb49e3251afd",
+      "size": 257
+    },
+    {
+      "path": "godot/scenes/m11_t17_physical_sensing_lab.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f75360bbbe2e129164a2c74be2a9de1cd593e63",
+      "size": 239
+    },
+    {
+      "path": "godot/scenes/main.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9499678dcabb8b67e2261bde95e8a9b206f88bf4",
+      "size": 179
+    },
+    {
+      "path": "godot/scenes/surface_zenith_city.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b327532c8034fbd86475818ac2f0f916e6c5944d",
+      "size": 208
+    },
+    {
+      "path": "godot/scenes/surface_zenith_fidelity_city.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b019f8ec2830fcfbbca6f8b65880a540bc0031fd",
+      "size": 216
+    },
+    {
+      "path": "godot/scenes/t18_t20_living_world_scene.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38e770544cb9c30d54e798796b5cf911b994deb7",
+      "size": 240
+    },
+    {
+      "path": "godot/scenes/t21_living_systems_scene.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffdd8c2d6055da797acdb5d5815520df6b559a29",
+      "size": 245
+    },
+    {
+      "path": "godot/scenes/t21_p2_living_terrace.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb6a9c50001ec081ab10fc8c68f594585fbcf68b",
+      "size": 253
+    },
+    {
+      "path": "godot/scenes/t21_p3_seasonal_terrace.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c290fe0a6d5cb4f5c239480b4911fb54a6c083a7",
+      "size": 226
+    },
+    {
+      "path": "godot/scenes/t21_p9_integrated_settlement.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "309ad7a5053e5e5728dc3f0391add68069be3e1f",
+      "size": 235
+    },
+    {
+      "path": "godot/scenes/t22_era_atlas.tscn",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a70710a0e64bf41ad31cf525557b49e8e71412f0",
+      "size": 317
+    },
+    {
+      "path": "godot/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f88e46b3aba25bfed4da7a6f822f45c9261b1a01"
+    },
+    {
+      "path": "godot/scripts/chapter_atmosphere_v2.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09e57bad978ac65879f7c17004d348330a34fcf4",
+      "size": 14304
+    },
+    {
+      "path": "godot/scripts/chapter_game_v2.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96acd5df165203195563a4d28e0da395242f76b1",
+      "size": 13388
+    },
+    {
+      "path": "godot/scripts/chapter_signal_instrument.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f441b1ad6c1c67a6400c4236df1718c00d8530dc",
+      "size": 6593
+    },
+    {
+      "path": "godot/scripts/connective_m5.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5a8fb300dcae23d8369abac1c65b4986d69d194",
+      "size": 6939
+    },
+    {
+      "path": "godot/scripts/environment_m1.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d8250f4d1bd19f127ec85b68499911a6d577e01",
+      "size": 10875
+    },
+    {
+      "path": "godot/scripts/environment_m8.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d660903feb8127b25ad9e728eaa57956a73cd5a",
+      "size": 6701
+    },
+    {
+      "path": "godot/scripts/game_loop.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c304d0c673e7a80abb168c79b7dc80d3282c0d4",
+      "size": 20897
+    },
+    {
+      "path": "godot/scripts/game_map.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d09afcf1687320b527eb6b88a262a68de80a867",
+      "size": 2200
+    },
+    {
+      "path": "godot/scripts/harvest_m4.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f90362735f6d640d8401639e75984d60f9f1af04",
+      "size": 7590
+    },
+    {
+      "path": "godot/scripts/m10_import_pilot.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "704029ae4dd11c3539beecb0b38ba84f13c384b7",
+      "size": 4460
+    },
+    {
+      "path": "godot/scripts/m10_static_batcher.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "681d78ecf88c16477ee11165419ae1d22f8917e3",
+      "size": 5058
+    },
+    {
+      "path": "godot/scripts/m11_anatomy_lab.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06646540e5278fe253be72bff286e7d54d220465",
+      "size": 11248
+    },
+    {
+      "path": "godot/scripts/m11_t07_joint_lab.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d07becef6005ba5eadbce40d720cefacf6fd0e5",
+      "size": 11159
+    },
+    {
+      "path": "godot/scripts/m11_t08_t09_lab.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77c29dbee755afb7fc48ebc7e8ab27f542eebdd6",
+      "size": 6563
+    },
+    {
+      "path": "godot/scripts/m11_t10_corridor_lab.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3382381218bd691a522285511e1de99a37794748",
+      "size": 10680
+    },
+    {
+      "path": "godot/scripts/m11_t11_reproductive_lab.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09508ec8b4e431a3759096e536140986f06a8ab1",
+      "size": 7143
+    },
+    {
+      "path": "godot/scripts/m11_t12_era_people_lab.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76ff61e5db16d8c360afb81cfebd30c7aca15dae",
+      "size": 10864
+    },
+    {
+      "path": "godot/scripts/m11_t13_skinned_character_lab.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6361bd2bd013755c8ce9d6580b19afecc2936abc",
+      "size": 16617
+    },
+    {
+      "path": "godot/scripts/m11_t14_creator_anatomy_review.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92d4649bc15d1dbf85bd2d499755f4285eb739f0",
+      "size": 8752
+    },
+    {
+      "path": "godot/scripts/m11_t15_settlement_geometry_lab.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5db7b36e072abeb2d2f9b46eb4cfd295dd167a8",
+      "size": 14632
+    },
+    {
+      "path": "godot/scripts/m11_t16_evolutionary_lab.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "def9a4db5691e349faabd7bfcfe4b6c096e2e8bf",
+      "size": 12093
+    },
+    {
+      "path": "godot/scripts/m11_t16_experimental_inhabitants.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "576eb3a69e431242f9ed154cb1eae245ff7a2d32",
+      "size": 10262
+    },
+    {
+      "path": "godot/scripts/m11_t17_physical_sensing_lab.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08f79c9e9ba563099e8e093fcad01a1ecc4c1193",
+      "size": 10675
+    },
+    {
+      "path": "godot/scripts/materials_m6.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac40d4920691b540a5228c17b597ba55dd5f48ab",
+      "size": 8220
+    },
+    {
+      "path": "godot/scripts/materials_m7.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d767977e92ea60adc90844c34040c915b3e16ec5",
+      "size": 5961
+    },
+    {
+      "path": "godot/scripts/nursery_m3.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1adc49c9c41e16e3b179a5ee68569635dfee6232",
+      "size": 5423
+    },
+    {
+      "path": "godot/scripts/observer.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "180506c40eabce471e2429372f6ae2fcddb1730e",
+      "size": 2317
+    },
+    {
+      "path": "godot/scripts/original_media_atlas.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b02bf485f1600d50e7f88678006a1e9244e5f38a",
+      "size": 6699
+    },
+    {
+      "path": "godot/scripts/station_m2.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dcd394dbdf669cc4d214e131d880cdbcbc3c69e0",
+      "size": 6883
+    },
+    {
+      "path": "godot/scripts/surface_zenith_assets.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c46b028dc55b98e1acda8b9c2fe2bf934d406130",
+      "size": 12077
+    },
+    {
+      "path": "godot/scripts/surface_zenith_city.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0049223cbdc8ad3f2ee336acc2f77a6e2219047c",
+      "size": 8201
+    },
+    {
+      "path": "godot/scripts/surface_zenith_fidelity_assets.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "939dc4a81987cfc5560f3c7154dfc39a68ffe2df",
+      "size": 13251
+    },
+    {
+      "path": "godot/scripts/surface_zenith_fidelity_city.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a75f04508b56ff4e89e2d8048c241da9e33c3b8",
+      "size": 5961
+    },
+    {
+      "path": "godot/scripts/t18_t20_living_world_scene.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0170088eedaf0d4844e89ef35211b4995f510dbc",
+      "size": 15930
+    },
+    {
+      "path": "godot/scripts/t21_living_systems_scene.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8dcea444ea6b08739db56de3d93760b634aae17",
+      "size": 15486
+    },
+    {
+      "path": "godot/scripts/t21_p2_living_terrace.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d31871ace1ae6c1157901215d0b8def9dee888b",
+      "size": 17710
+    },
+    {
+      "path": "godot/scripts/t21_p3_seasonal_calendar.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "685f25ab25677d4f93fae4f2c735096c60ab54ff",
+      "size": 3255
+    },
+    {
+      "path": "godot/scripts/t21_p3_seasonal_terrace.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed974c08c0a73e17f3ba6706ff9c3209cd34d7fb",
+      "size": 3660
+    },
+    {
+      "path": "godot/scripts/t21_p9_integrated_settlement.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dcb6918957bf740bc0a1c5e325041331d57cf86",
+      "size": 5886
+    },
+    {
+      "path": "godot/scripts/t22_era_atlas.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4689b4c8c5107d94458530a222b8ca18a50ad666",
+      "size": 3771
+    },
+    {
+      "path": "godot/scripts/t22_era_registry.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab2c52183f485dd103ebb07bd8d12006188e64df",
+      "size": 2573
+    },
+    {
+      "path": "godot/scripts/world.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c6804da994906cf364bcb3d11737ee849c73d66",
+      "size": 17730
+    },
+    {
+      "path": "godot/tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e81cbe0dd47e3cf243308e8d0c1c1012e431bd93"
+    },
+    {
+      "path": "godot/tests/browser_m8.cjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "603e5b41a999e21f7cd84cdaead9479b66f99b2c",
+      "size": 3934
+    },
+    {
+      "path": "godot/tests/chapter_full_loop_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d27fc22e28c23d50182cf01f72b87ff11a2693cc",
+      "size": 3014
+    },
+    {
+      "path": "godot/tests/chapter_v2_play_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e109daf32b124cab32a5dd83a9a781a15772c82",
+      "size": 4955
+    },
+    {
+      "path": "godot/tests/compare_m10_visual.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "763eb44a92a9fb7461a45233c3bebcc01ae519eb",
+      "size": 4404
+    },
+    {
+      "path": "godot/tests/export_m11_t13_glb.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1d8f0d58fb96a3a31eb6cbdd9bc077ddd1f6784",
+      "size": 4002
+    },
+    {
+      "path": "godot/tests/export_m11_t16_evolutionary_glb.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c6e09d60e8db54d57fd317aa867af994273782b",
+      "size": 6796
+    },
+    {
+      "path": "godot/tests/export_surface_zenith_assets.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e63fc4b45f96553780557157e75f9a8e4041e9ae",
+      "size": 2109
+    },
+    {
+      "path": "godot/tests/export_surface_zenith_fidelity.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abec5d7a03296b764f150821cabc2e6241ac5d45",
+      "size": 3039
+    },
+    {
+      "path": "godot/tests/m10_import_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a36f57bdefa1ff34c67992740a01a79ef7810bb3",
+      "size": 3228
+    },
+    {
+      "path": "godot/tests/m10_static_batch_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4fbc3ef6c63127351209b2872777022da0544d6",
+      "size": 3852
+    },
+    {
+      "path": "godot/tests/m11_anatomy_lab_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d495ad60c8c5e0231fdeb03a7c3580f61345652b",
+      "size": 3505
+    },
+    {
+      "path": "godot/tests/m11_t07_joint_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89698958412cb5608a00dc18a40d37e4378dde90",
+      "size": 4361
+    },
+    {
+      "path": "godot/tests/m11_t08_t09_lab_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26f9f50c3ff719f2c4144f2d853ac5cf171d3f69",
+      "size": 2367
+    },
+    {
+      "path": "godot/tests/m11_t10_lab_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ba04f369c1aac4275a7603b1b797623705f57b9d",
+      "size": 2569
+    },
+    {
+      "path": "godot/tests/m11_t11_lab_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81bbd6c6f17ee7d3217202740dc0e8e33b3a07d1",
+      "size": 2732
+    },
+    {
+      "path": "godot/tests/m11_t12_lab_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e5039a0cef79023ad39bef84049c5e7d4133ebd",
+      "size": 3076
+    },
+    {
+      "path": "godot/tests/m11_t13_skinned_lab_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0c0abfe604e20de250eae8b7c0e1922edd4740b",
+      "size": 5171
+    },
+    {
+      "path": "godot/tests/m11_t14_review_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb6e4135bc80af1b3d88e82adeff1834667ae9e8",
+      "size": 2726
+    },
+    {
+      "path": "godot/tests/m11_t15_settlement_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ee93d121a151cc7f8557bb5cc5fb8d54e8b7d91",
+      "size": 4314
+    },
+    {
+      "path": "godot/tests/m11_t16_actor_integration_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8420b314e1b26184174a8b51460784c66711bc95",
+      "size": 3716
+    },
+    {
+      "path": "godot/tests/m11_t16_evolutionary_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "752e54665711daf430eedf0437c3721a3a2b8c00",
+      "size": 4354
+    },
+    {
+      "path": "godot/tests/m11_t17_sensing_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a94fc7d26abf97afd29f0a6efff72dfbb11eec60",
+      "size": 3453
+    },
+    {
+      "path": "godot/tests/original_media_atlas_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89ee393c98cbc22fc5403db2afec2b410f2c638e",
+      "size": 3123
+    },
+    {
+      "path": "godot/tests/render_chapter_states.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0c4e0a35265916d96fcdc3538cd7bfb8adfcad6",
+      "size": 2925
+    },
+    {
+      "path": "godot/tests/render_m10.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4550c209010a40cc06a21b47f265034feff6cbcd",
+      "size": 3522
+    },
+    {
+      "path": "godot/tests/render_m11_t07.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bd27e99a914453a848081c3a6a52a83c10b46c8",
+      "size": 2348
+    },
+    {
+      "path": "godot/tests/render_m11_t08_t09.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1de80605186786e9c8e1dc785fae01a508f56a6",
+      "size": 2123
+    },
+    {
+      "path": "godot/tests/render_m11_t10.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85a45248873299bf6e533938f5e52a6e3d261f7e",
+      "size": 2479
+    },
+    {
+      "path": "godot/tests/render_m11_t11.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58267709e875407c1cb8dc4b9f914ecc890bba66",
+      "size": 2262
+    },
+    {
+      "path": "godot/tests/render_m11_t12.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c439ed85836fcf4de5936dd85c48de32628dcb3c",
+      "size": 2725
+    },
+    {
+      "path": "godot/tests/render_m11_t13.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c47ab8ae17c7d04af0c736c361df94d15caeca8",
+      "size": 2679
+    },
+    {
+      "path": "godot/tests/render_m11_t14.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b66c464e18374a3577ec53329b41c2d3d6f9c15",
+      "size": 2558
+    },
+    {
+      "path": "godot/tests/render_m11_t15.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "770a0acdc5d9779753ac3c3cee6d811b75d75bfe",
+      "size": 2883
+    },
+    {
+      "path": "godot/tests/render_m11_t16.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35bf830a21230fa70d4c66b5c3e0de1153a51b40",
+      "size": 2339
+    },
+    {
+      "path": "godot/tests/render_m11_t16_evolutionary.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7151d1ddd0e5669108cace092ac88a62c0d96a5",
+      "size": 2440
+    },
+    {
+      "path": "godot/tests/render_m11_t17.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f80c15c4cedbd2a128a9e2ac54dde78073fcead6",
+      "size": 2247
+    },
+    {
+      "path": "godot/tests/render_m7.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "836d91119a0c23f7a09e6762d135e6a1d3c60cab",
+      "size": 5332
+    },
+    {
+      "path": "godot/tests/render_surface_zenith.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a9afd35a6f5d0e0c8f8db8a0a75feb3fc5e3b95",
+      "size": 1159
+    },
+    {
+      "path": "godot/tests/render_surface_zenith_fidelity.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9feda58d027480ddd234924e4a25644e6b9da98",
+      "size": 1725
+    },
+    {
+      "path": "godot/tests/render_t18_t20_living_world.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49fcd7f90102dc29380d1f9b054f3ccb83081e59",
+      "size": 2760
+    },
+    {
+      "path": "godot/tests/render_t21_living_systems.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a44b87e76e0ae891ea0c26c67a6980f871ee3371",
+      "size": 2934
+    },
+    {
+      "path": "godot/tests/render_t21_p2_living_terrace.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3755c99db587dc29b9d71500dc0fe2abdd3e718",
+      "size": 3544
+    },
+    {
+      "path": "godot/tests/render_t21_p3_seasonal.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b43e4b4c16787bd4eb0b2280382ba5e10e8b9500",
+      "size": 1846
+    },
+    {
+      "path": "godot/tests/render_t22_era_integrated.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c9628fa6a65293ea23a5fa76967678b12fe1bd2",
+      "size": 2233
+    },
+    {
+      "path": "godot/tests/smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0050fb2830ab2f6f8029d7adaa2ebba8bdb49fd1",
+      "size": 4261
+    },
+    {
+      "path": "godot/tests/summarize_m10_web_profiles.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e0613f28c7a17c01b76b98a4f9dd858a24460cb",
+      "size": 3941
+    },
+    {
+      "path": "godot/tests/t18_t20_living_world_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04bf1d240d1a8a2ec0e7e25440970ffbc6ed13bc",
+      "size": 4240
+    },
+    {
+      "path": "godot/tests/t21_living_systems_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e917a254af9fb7049587ef0f898fa9837c4e394d",
+      "size": 4440
+    },
+    {
+      "path": "godot/tests/t21_p2_living_terrace_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a34d3a631c109a89f0692d7deab814aad3e26e9d",
+      "size": 4232
+    },
+    {
+      "path": "godot/tests/t21_p3_seasonal_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14c5ee3c2d20b2d6d3120a9f0953d3aa04f1fa6e",
+      "size": 2456
+    },
+    {
+      "path": "godot/tests/t22_era_integrated_smoke.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb0dba6283403261d16d254294eed46848dc3507",
+      "size": 4133
+    },
+    {
+      "path": "godot/tests/test_m11_t08_t09.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7bb16295f2384b90d8637b6ebba4897ee672813d",
+      "size": 4073
+    },
+    {
+      "path": "godot/tests/test_m11_t10_mechanics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40882189eb15e9d5e178f87ba5f5668404634d20",
+      "size": 5743
+    },
+    {
+      "path": "godot/tests/test_m11_t11_reproduction.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d632eabaf64e57cf794311dbcd98f2f889acf7d",
+      "size": 5049
+    },
+    {
+      "path": "godot/tests/test_m11_t12_science_first.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b23ce06f9f5113683338880cceb9e6b541cda412",
+      "size": 5253
+    },
+    {
+      "path": "godot/tests/test_m11_t14_anatomy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "793dace0671eb9a32d7c53b51f3a4e570d3724c5",
+      "size": 2155
+    },
+    {
+      "path": "godot/tests/test_m11_t15_geometry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eaf31fad5cc1e982a2a17736eb9ae360ef0b1fc6",
+      "size": 2183
+    },
+    {
+      "path": "godot/tests/verify_m11_t16_exported_glb.gd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83c64db9727759d5c89f891b7fc57fc1d5027086",
+      "size": 1533
+    },
+    {
+      "path": "godot/tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d44faf2abdc242c5e98109ab330b3d9c5c13d1e3"
+    },
+    {
+      "path": "godot/tools/build_desktop.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02722af4560d56b5874c28d8239621ee7f49f3e7",
+      "size": 6783
+    },
+    {
+      "path": "godot/tools/build_web.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8e2b89cd8f36d053c9c3630ff5ea56c10e0b0cb",
+      "size": 1722
+    },
+    {
+      "path": "godot/tools/m11_t08_t09_analysis.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "171ae65374a8bf211dbb195581fea5123ee63636",
+      "size": 15051
+    },
+    {
+      "path": "godot/tools/m11_t10_mechanics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09d32951726328ca84a701cb06856b6530bf5e7d",
+      "size": 17132
+    },
+    {
+      "path": "godot/tools/m11_t11_reproduction.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0632b1b0c670a0b2bfd285183644e93ac2128c5e",
+      "size": 9746
+    },
+    {
+      "path": "godot/tools/m11_t16_evolutionary_models.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eac62b0bf9d5ae85a989615640df98bd7952b313",
+      "size": 10647
+    },
+    {
+      "path": "godot/tools/m11_t16_export_glb.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "997757b085ba7577e06a9ed727fc28a8c5c5bdc5",
+      "size": 10107
+    },
+    {
+      "path": "godot/tools/m11_t17_sensing.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07c223b1f3cd76f24eaa8b789061c4da69997ba5",
+      "size": 4751
+    },
+    {
+      "path": "godot/tools/partition_source_glbs.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2d7407dcef8ad7bd499dd3e90a14b6a3b41d2e2",
+      "size": 4754
+    },
+    {
+      "path": "godot/tools/render_m11_t08_t09.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa68739a48304b46001be63f074430ec1d88b56d",
+      "size": 6710
+    },
+    {
+      "path": "godot/tools/render_m11_t10.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e1e2da2eae7b2de7e8f2479d52c0e4c95718147",
+      "size": 12239
+    },
+    {
+      "path": "godot/tools/stage_m6_assets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14bb83bce7848f53bf1e074e66f3e8b42a4e66b8",
+      "size": 3534
+    },
+    {
+      "path": "godot/tools/validate_m11_anatomy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "495f239a32891a81f976dc3a7bddf9b28441336d",
+      "size": 4268
+    },
+    {
+      "path": "godot/tools/validate_m11_t07_skeleton.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7274d193e0b417b5d91769481f942414eccb513",
+      "size": 7332
+    },
+    {
+      "path": "godot/tools/validate_m11_t12_science_first.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bcede1d86ce29b93f8d098ebefcda51337e177c7",
+      "size": 8903
+    },
+    {
+      "path": "godot/tools/validate_m11_t14_anatomy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42ac46ba2d013fb1211b75cf8798920d001f7bc0",
+      "size": 4158
+    },
+    {
+      "path": "godot/tools/validate_m11_t15_geometry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3565faaa5439be36fa11314738858732c96013c",
+      "size": 3747
+    },
+    {
+      "path": "godot/tools/validate_t18_t20_story.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0df53b743857d5aef7081125fcaad65462b8a994",
+      "size": 2038
+    },
+    {
+      "path": "godot/tools/validate_t21_living_systems.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c7c0845d15aad001559ac5ee8aec2e36bdcd3cf",
+      "size": 2817
+    },
+    {
+      "path": "godot/tools/validate_t21_p2_terrace.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0812bae5748236d2974988a87b8297b82ea181c3",
+      "size": 2326
+    },
+    {
+      "path": "godot/tools/validate_worldbook.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dfb4dd794ac384ec2e85ff608d361ffc012692a",
+      "size": 3312
+    },
+    {
+      "path": "vercel.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd02fbd85dce02004f2d17186574cb7bdd2e9471",
+      "size": 566
+    }
+  ]
+}

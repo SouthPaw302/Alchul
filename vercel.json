@@ -2,8 +2,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "version": 2,
   "framework": null,
-  "buildCommand": "bash godot/tools/build_web.sh",
-  "outputDirectory": "godot/build/web",
+  "buildCommand": "bash web/scripts/build_portal.sh",
+  "outputDirectory": "web/dist",
   "headers": [
     {
       "source": "/(.*)",

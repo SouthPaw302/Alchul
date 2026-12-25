@@ -1,5 +1,7 @@
 # Alchul
 
+**Unified portal (December 25, 2026):** The browser companion has been consolidated under [web/](web/README.md). The canonical documents remain here; the portal builds a fresh index and includes the independently exported Godot world at `world/index.html`. No Gemini service or second repository is required. The earlier browser prototype is historical provenance, not a runtime dependency. The existing Godot project remains unchanged.
+
 **Active creative priority (November 25, 2026):** Continue developing the ALCHUL Chronicles. All outstanding scientific research, human review, model validation, asset QA and release maintenance are parked in the [Deferred Research & Human Validation Register](RESEARCH/PENDING_RESEARCH_AND_HUMAN_VALIDATION.md). They are not prerequisites for writing the story; existing evidence and canon remain preserved.
 
 **The central and independent home for the Alchul universe and its native Godot 4 world.** This repository contains authoritative lore, scientific research, a playable native Godot Chapter I, the integrated M1–M6 first-party media atlas, M11 comparative anatomy research, local scene data, and native validation workflows.
